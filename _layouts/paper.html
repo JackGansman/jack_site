@@ -1,0 +1,13 @@
+---
+layout: default
+---
+    <article class="wrap paper">
+      <header class="page-head">
+        <h1>{{ page.title }}</h1>
+        <p class="meta">{{ page.date | date: "%B %-d, %Y" }}</p>
+        {%- if page.pdf %}
+        <a class="pdf-link" href="{{ page.pdf }}">Download PDF</a>
+        {%- endif %}
+      </header>
+{{ content }}
+    </article>
